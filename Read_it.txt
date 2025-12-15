@@ -1,0 +1,34 @@
+# SQL Practice – Daily Learning Repository
+
+This repository contains my **daily SQL practice**, built consistently to strengthen real-world data querying skills.
+
+## What this repo covers
+
+* Core SQL fundamentals (SELECT, WHERE, JOIN, GROUP BY, HAVING)
+* Subqueries & CTEs
+* Aggregations & analytics-style queries
+* Date/time handling
+* Data cleaning & transformation queries
+* Business-focused questions (customers, orders, revenue, retention, AOV, etc.)
+
+## How this repo is built
+
+* Queries are written **daily** as part of regular practice
+* Focus is on **logic clarity**, not just syntax
+* Most problems are framed like **real interview / business scenarios**
+
+## Who this is for
+
+* Beginners building strong SQL foundations
+* Students preparing for **data / analyst / backend interviews**
+* Anyone who wants to think in **business questions → SQL answers**
+
+## Philosophy
+
+> Consistency beats talent. SQL is learned by writing queries, not watching tutorials.
+
+This repo reflects **incremental improvement**, real mistakes, and practical solutions — exactly how SQL is used in the industry.
+
+---
+
+Feel free to explore, fork, or suggest improvements.
